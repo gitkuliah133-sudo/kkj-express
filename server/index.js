@@ -1,1 +1,3 @@
-export { default } from './src/index.js';
+import 'express';
+import app from './src/index.js';
+export default app;
