@@ -25,3 +25,6 @@ QRIS is a simulation only; it does not create a real payment request or collect 
 
 ## Deployment
 Deploy the client as a static Vite site and the API as a Node.js web service. Set `VITE_API_URL` to the deployed API URL, and configure `DATABASE_URL`, `JWT_SECRET`, `CLIENT_ORIGIN`, and `NODE_ENV=production` on the API host. Never commit `.env` files.
+
+
+Owner and rider workspaces are separated by account role.
