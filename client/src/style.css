@@ -40,3 +40,6 @@
 
 /* Owner topbar logout button */
 .owner-top-left{display:flex;align-items:center;gap:18px}.owner-top-logout{display:inline-flex;align-items:center;gap:8px;border:1px solid #ded9ca;background:transparent;color:#514d43;border-radius:22px;padding:9px 14px;font:inherit;font-size:11px;cursor:pointer;transition:background .2s,border-color .2s}.owner-top-logout:hover{background:#eeece3;border-color:#c9c2b0}
+
+/* Match Owner header profile to Rider header */
+.owner-topbar .owner-profile{display:flex;align-items:center;gap:28px}.owner-topbar .owner-profile-info{display:flex;flex-direction:column;align-items:flex-start;gap:5px}.owner-topbar .owner-profile-info b{font-size:14px;color:#292824}.owner-topbar .owner-profile-info small{font-size:12px;color:#817d73;margin:0}.owner-topbar .owner-top-logout{display:flex;align-items:center;justify-content:center;width:36px;height:36px;padding:0;border:0;background:transparent;color:#292824;border-radius:8px;cursor:pointer}.owner-topbar .owner-top-logout:hover{background:#eeece3}
