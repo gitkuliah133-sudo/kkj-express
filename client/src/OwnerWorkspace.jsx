@@ -1,5 +1,5 @@
-import React,{useEffect,useMemo,useState} from 'react';
-import {House,ChartNoAxesCombined,Receipt,Wallet,Package,Boxes,Users,RefreshCw,LogOut,ShieldCheck,Plus,Search,X,Download,CheckCircle2,Clock,AlertTriangle} from 'lucide-react';
+import React,{useEffect,useState} from 'react';
+import {House,ChartLine,Receipt,Wallet,Package,Boxes,Users,RefreshCw,LogOut,ShieldCheck,Plus,X,Download} from 'lucide-react';
 const money=n=>'Rp'+Number(n||0).toLocaleString('id-ID');
 const dateFmt=v=>v?new Date(v).toLocaleDateString('id-ID',{day:'2-digit',month:'short',year:'numeric'}):'—';
 const dtFmt=v=>v?new Date(v).toLocaleString('id-ID',{dateStyle:'medium',timeStyle:'short'}):'—';
