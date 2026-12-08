@@ -8,5 +8,5 @@ CREATE TABLE IF NOT EXISTS stock_movements (id BIGSERIAL PRIMARY KEY, ingredient
 CREATE INDEX IF NOT EXISTS idx_transactions_created ON transactions(created_at DESC);
 CREATE INDEX IF NOT EXISTS idx_transaction_items_tx ON transaction_items(transaction_id);
 INSERT INTO products(name,category,price,stock) SELECT v.name,v.category,v.price,v.stock FROM (VALUES ('Kopi Susu Gula Aren','Kopi',18000,24),('Caffè Latte','Kopi',20000,18),('Americano','Kopi',15000,20),('Cappuccino','Kopi',20000,16),('Chocolate','Non-kopi',18000,12),('Matcha Latte','Non-kopi',22000,8)) AS v(name,category,price,stock) WHERE NOT EXISTS (SELECT 1 FROM products);
-INSERT INTO ingredients(name,unit,stock,minimum_stock) SELECT * FROM (VALUES ('Biji kopi','kg',1.8,1.0),('Susu segar','liter',1.2,2.0),('Gula aren','liter',1.5,1.0)) AS v(name,unit,stock,minimum_stock) WHERE NOT EXISTS (SELECT 1 FROM ingredients);
+INSERT INTO ingredients(name,unit,stock,minimum_stock) SELECT * FROM (VALUES ('Bahan baku utama','kg',1.8,1.0),('Susu segar','liter',1.2,2.0),('Gula aren','liter',1.5,1.0)) AS v(name,unit,stock,minimum_stock) WHERE NOT EXISTS (SELECT 1 FROM ingredients);
 INSERT INTO carts(name,code) VALUES('Gerobak 03','GEROBAK-03') ON CONFLICT(code) DO NOTHING;
